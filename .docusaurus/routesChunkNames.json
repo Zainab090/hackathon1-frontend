@@ -1,0 +1,214 @@
+{
+  "/hackathon-book/__docusaurus/debug-7d6": {
+    "__comp": "__comp---theme-debug-config-23-a-2ff",
+    "__context": {
+      "plugin": "plugin---hackathon-book-docusaurus-debug-486-41b"
+    }
+  },
+  "/hackathon-book/__docusaurus/debug/config-91c": {
+    "__comp": "__comp---theme-debug-config-23-a-2ff",
+    "__context": {
+      "plugin": "plugin---hackathon-book-docusaurus-debug-486-41b"
+    }
+  },
+  "/hackathon-book/__docusaurus/debug/content-5bc": {
+    "__comp": "__comp---theme-debug-contentba-8-ce7",
+    "__context": {
+      "plugin": "plugin---hackathon-book-docusaurus-debug-486-41b"
+    },
+    "allContent": "allContent---hackathon-book-docusaurus-debug-content-246-f04"
+  },
+  "/hackathon-book/__docusaurus/debug/globalData-a26": {
+    "__comp": "__comp---theme-debug-global-dataede-0fa",
+    "__context": {
+      "plugin": "plugin---hackathon-book-docusaurus-debug-486-41b"
+    }
+  },
+  "/hackathon-book/__docusaurus/debug/metadata-613": {
+    "__comp": "__comp---theme-debug-site-metadata-68-e-3d4",
+    "__context": {
+      "plugin": "plugin---hackathon-book-docusaurus-debug-486-41b"
+    }
+  },
+  "/hackathon-book/__docusaurus/debug/registry-4ce": {
+    "__comp": "__comp---theme-debug-registry-679-501",
+    "__context": {
+      "plugin": "plugin---hackathon-book-docusaurus-debug-486-41b"
+    }
+  },
+  "/hackathon-book/__docusaurus/debug/routes-388": {
+    "__comp": "__comp---theme-debug-routes-946-699",
+    "__context": {
+      "plugin": "plugin---hackathon-book-docusaurus-debug-486-41b"
+    }
+  },
+  "/hackathon-book/blog-156": {
+    "__comp": "__comp---theme-blog-list-pagea-6-a-7ba",
+    "__context": {
+      "plugin": "plugin---hackathon-book-blog-73-c-e4f"
+    },
+    "sidebar": "sidebar---hackathon-book-blog-814-528",
+    "items": [
+      {
+        "content": "content---hackathon-book-blog-019-bd5"
+      }
+    ],
+    "metadata": "metadata---hackathon-book-blog-04-a-800"
+  },
+  "/hackathon-book/blog/2025/01/01/welcome-270": {
+    "__comp": "__comp---theme-blog-post-pageccc-cab",
+    "__context": {
+      "plugin": "plugin---hackathon-book-blog-73-c-e4f"
+    },
+    "sidebar": "sidebar---hackathon-book-blog-814-528",
+    "content": "content---hackathon-book-blog-2025-01-01-welcome-3-f-1-8bb"
+  },
+  "/hackathon-book/blog/archive-a1d": {
+    "__comp": "__comp---theme-blog-archive-page-9-e-4-1d8",
+    "__context": {
+      "plugin": "plugin---hackathon-book-blog-73-c-e4f"
+    },
+    "archive": "archive---hackathon-book-blog-archivef-59-997"
+  },
+  "/hackathon-book/blog/tags-f4f": {
+    "__comp": "__comp---theme-blog-tags-list-page-01-a-d0b",
+    "__context": {
+      "plugin": "plugin---hackathon-book-blog-73-c-e4f"
+    },
+    "sidebar": "sidebar---hackathon-book-blog-814-528",
+    "tags": "tags---hackathon-book-blog-tags-7-f-4-0af"
+  },
+  "/hackathon-book/blog/tags/physical-ai-e48": {
+    "__comp": "__comp---theme-blog-tags-posts-page-687-b6c",
+    "__context": {
+      "plugin": "plugin---hackathon-book-blog-73-c-e4f"
+    },
+    "sidebar": "sidebar---hackathon-book-blog-814-528",
+    "items": [
+      {
+        "content": "content---hackathon-book-blog-019-bd5"
+      }
+    ],
+    "tag": "tag---hackathon-book-blog-tags-physical-ai-917-b09",
+    "listMetadata": "listMetadata---hackathon-book-blog-tags-physical-aid-7-a-c74"
+  },
+  "/hackathon-book/blog/tags/robotics-45e": {
+    "__comp": "__comp---theme-blog-tags-posts-page-687-b6c",
+    "__context": {
+      "plugin": "plugin---hackathon-book-blog-73-c-e4f"
+    },
+    "sidebar": "sidebar---hackathon-book-blog-814-528",
+    "items": [
+      {
+        "content": "content---hackathon-book-blog-019-bd5"
+      }
+    ],
+    "tag": "tag---hackathon-book-blog-tags-roboticsec-7-3eb",
+    "listMetadata": "listMetadata---hackathon-book-blog-tags-robotics-927-cbf"
+  },
+  "/hackathon-book/blog/tags/textbook-40f": {
+    "__comp": "__comp---theme-blog-tags-posts-page-687-b6c",
+    "__context": {
+      "plugin": "plugin---hackathon-book-blog-73-c-e4f"
+    },
+    "sidebar": "sidebar---hackathon-book-blog-814-528",
+    "items": [
+      {
+        "content": "content---hackathon-book-blog-019-bd5"
+      }
+    ],
+    "tag": "tag---hackathon-book-blog-tags-textbook-300-e38",
+    "listMetadata": "listMetadata---hackathon-book-blog-tags-textbook-48-f-f2e"
+  },
+  "/hackathon-book/chatbot-bc8": {
+    "__comp": "__comp---site-src-pages-chatbot-jsb-34-5a2",
+    "__context": {
+      "plugin": "plugin---hackathon-book-chatbot-689-957"
+    },
+    "config": "config---hackathon-book-chatbot-5-e-9-890"
+  },
+  "/hackathon-book/docs-b29": {
+    "__comp": "__comp---theme-docs-root-5-e-9-0b6",
+    "__context": {
+      "plugin": "plugin---hackathon-book-docs-292-eff"
+    }
+  },
+  "/hackathon-book/docs-b92": {
+    "__comp": "__comp---theme-doc-version-roota-7-b-5de",
+    "version": "version---hackathon-book-docs-935-1b4"
+  },
+  "/hackathon-book/docs-0da": {
+    "__comp": "__comp---theme-doc-roota-94-67a"
+  },
+  "/hackathon-book/docs/chapters/modules/module-01-introduction-to-physical-ai/lesson-01/intro-1c6": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---hackathon-book-docs-chapters-modules-module-01-introduction-to-physical-ai-lesson-01-intro-6-bc-a0d"
+  },
+  "/hackathon-book/docs/chapters/modules/module-01-introduction-to-physical-ai/lesson-02/intro-d37": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---hackathon-book-docs-chapters-modules-module-01-introduction-to-physical-ai-lesson-02-intro-732-af9"
+  },
+  "/hackathon-book/docs/chapters/modules/module-01-introduction-to-physical-ai/lesson-03/intro-84a": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---hackathon-book-docs-chapters-modules-module-01-introduction-to-physical-ai-lesson-03-intro-6-c-1-703"
+  },
+  "/hackathon-book/docs/chapters/modules/module-02-embodied-intelligence/lesson-01/intro-8cf": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---hackathon-book-docs-chapters-modules-module-02-embodied-intelligence-lesson-01-intro-39-a-07f"
+  },
+  "/hackathon-book/docs/chapters/modules/module-02-embodied-intelligence/lesson-02/intro-49f": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---hackathon-book-docs-chapters-modules-module-02-embodied-intelligence-lesson-02-intro-9-ea-94d"
+  },
+  "/hackathon-book/docs/chapters/modules/module-02-embodied-intelligence/lesson-03/intro-571": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---hackathon-book-docs-chapters-modules-module-02-embodied-intelligence-lesson-03-introfd-0-acb"
+  },
+  "/hackathon-book/docs/chapters/modules/module-03-robotic-nervous-systems/lesson-01/intro-03f": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---hackathon-book-docs-chapters-modules-module-03-robotic-nervous-systems-lesson-01-introd-65-207"
+  },
+  "/hackathon-book/docs/chapters/modules/module-03-robotic-nervous-systems/lesson-02/intro-371": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---hackathon-book-docs-chapters-modules-module-03-robotic-nervous-systems-lesson-02-intro-758-70b"
+  },
+  "/hackathon-book/docs/chapters/modules/module-03-robotic-nervous-systems/lesson-03/intro-226": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---hackathon-book-docs-chapters-modules-module-03-robotic-nervous-systems-lesson-03-introdf-1-584"
+  },
+  "/hackathon-book/docs/chapters/modules/module-04-perception-and-control/lesson-01/intro-b88": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---hackathon-book-docs-chapters-modules-module-04-perception-and-control-lesson-01-introde-3-168"
+  },
+  "/hackathon-book/docs/chapters/modules/module-04-perception-and-control/lesson-02/intro-dc7": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---hackathon-book-docs-chapters-modules-module-04-perception-and-control-lesson-02-intro-827-673"
+  },
+  "/hackathon-book/docs/chapters/modules/module-04-perception-and-control/lesson-03/intro-2e4": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---hackathon-book-docs-chapters-modules-module-04-perception-and-control-lesson-03-introcfd-f39"
+  },
+  "/hackathon-book/docs/chapters/modules/module-05-advanced-topics/lesson-01/intro-08a": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---hackathon-book-docs-chapters-modules-module-05-advanced-topics-lesson-01-intro-2-b-0-005"
+  },
+  "/hackathon-book/docs/chapters/modules/module-05-advanced-topics/lesson-02/intro-9eb": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---hackathon-book-docs-chapters-modules-module-05-advanced-topics-lesson-02-intro-8-b-3-773"
+  },
+  "/hackathon-book/docs/chapters/modules/module-05-advanced-topics/lesson-03/intro-a4e": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---hackathon-book-docs-chapters-modules-module-05-advanced-topics-lesson-03-intro-743-938"
+  },
+  "/hackathon-book/docs/intro-07d": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---hackathon-book-docs-intro-0-e-3-7f2"
+  },
+  "/hackathon-book/-278": {
+    "__comp": "__comp---site-src-pages-index-jsc-4-f-f99",
+    "__context": {
+      "plugin": "plugin---hackathon-book-chatbot-689-957"
+    },
+    "config": "config---hackathon-book-chatbot-5-e-9-890"
+  }
+}

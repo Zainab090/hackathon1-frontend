@@ -1,0 +1,108 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/hackathon-book/docs",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/hackathon-book/docs",
+          "mainDocId": "intro",
+          "docs": [
+            {
+              "id": "chapters/modules/module-01-introduction-to-physical-ai/lesson-01/intro",
+              "path": "/hackathon-book/docs/chapters/modules/module-01-introduction-to-physical-ai/lesson-01/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapters/modules/module-01-introduction-to-physical-ai/lesson-02/intro",
+              "path": "/hackathon-book/docs/chapters/modules/module-01-introduction-to-physical-ai/lesson-02/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapters/modules/module-01-introduction-to-physical-ai/lesson-03/intro",
+              "path": "/hackathon-book/docs/chapters/modules/module-01-introduction-to-physical-ai/lesson-03/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapters/modules/module-02-embodied-intelligence/lesson-01/intro",
+              "path": "/hackathon-book/docs/chapters/modules/module-02-embodied-intelligence/lesson-01/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapters/modules/module-02-embodied-intelligence/lesson-02/intro",
+              "path": "/hackathon-book/docs/chapters/modules/module-02-embodied-intelligence/lesson-02/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapters/modules/module-02-embodied-intelligence/lesson-03/intro",
+              "path": "/hackathon-book/docs/chapters/modules/module-02-embodied-intelligence/lesson-03/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapters/modules/module-03-robotic-nervous-systems/lesson-01/intro",
+              "path": "/hackathon-book/docs/chapters/modules/module-03-robotic-nervous-systems/lesson-01/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapters/modules/module-03-robotic-nervous-systems/lesson-02/intro",
+              "path": "/hackathon-book/docs/chapters/modules/module-03-robotic-nervous-systems/lesson-02/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapters/modules/module-03-robotic-nervous-systems/lesson-03/intro",
+              "path": "/hackathon-book/docs/chapters/modules/module-03-robotic-nervous-systems/lesson-03/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapters/modules/module-04-perception-and-control/lesson-01/intro",
+              "path": "/hackathon-book/docs/chapters/modules/module-04-perception-and-control/lesson-01/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapters/modules/module-04-perception-and-control/lesson-02/intro",
+              "path": "/hackathon-book/docs/chapters/modules/module-04-perception-and-control/lesson-02/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapters/modules/module-04-perception-and-control/lesson-03/intro",
+              "path": "/hackathon-book/docs/chapters/modules/module-04-perception-and-control/lesson-03/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapters/modules/module-05-advanced-topics/lesson-01/intro",
+              "path": "/hackathon-book/docs/chapters/modules/module-05-advanced-topics/lesson-01/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapters/modules/module-05-advanced-topics/lesson-02/intro",
+              "path": "/hackathon-book/docs/chapters/modules/module-05-advanced-topics/lesson-02/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapters/modules/module-05-advanced-topics/lesson-03/intro",
+              "path": "/hackathon-book/docs/chapters/modules/module-05-advanced-topics/lesson-03/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "intro",
+              "path": "/hackathon-book/docs/intro",
+              "sidebar": "tutorialSidebar"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "tutorialSidebar": {
+              "link": {
+                "path": "/hackathon-book/docs/intro",
+                "label": "intro"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

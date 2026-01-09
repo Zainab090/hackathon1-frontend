@@ -1,0 +1,43 @@
+{
+  "blogPosts": [
+    {
+      "id": "/2025/01/01/welcome",
+      "metadata": {
+        "permalink": "/hackathon-book/blog/2025/01/01/welcome",
+        "editUrl": "https://github.com/DADAbhai-traders/hackathon-book/edit/main/blog/2025-01-01-welcome.md",
+        "source": "@site/blog/2025-01-01-welcome.md",
+        "title": "Welcome to the Physical AI Textbook Blog",
+        "description": "Welcome to the official blog for the AI-Native Technical Textbook on Physical AI & Humanoid Robotics.",
+        "date": "2025-01-01T00:00:00.000Z",
+        "formattedDate": "January 1, 2025",
+        "tags": [
+          {
+            "label": "physical-ai",
+            "permalink": "/hackathon-book/blog/tags/physical-ai"
+          },
+          {
+            "label": "robotics",
+            "permalink": "/hackathon-book/blog/tags/robotics"
+          },
+          {
+            "label": "textbook",
+            "permalink": "/hackathon-book/blog/tags/textbook"
+          }
+        ],
+        "readingTime": 0.225,
+        "hasTruncateMarker": false,
+        "authors": [],
+        "frontMatter": {
+          "title": "Welcome to the Physical AI Textbook Blog",
+          "tags": [
+            "physical-ai",
+            "robotics",
+            "textbook"
+          ]
+        },
+        "unlisted": false
+      },
+      "content": "Welcome to the official blog for the AI-Native Technical Textbook on Physical AI & Humanoid Robotics.\n\nThis blog will feature updates about the textbook, insights into Physical AI concepts, and practical examples of implementing robotics systems with modern AI techniques.\n\nStay tuned for more content!"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "chapters/modules/module-03-robotic-nervous-systems/lesson-02/intro",
+  "title": "Lesson 2: ROS - The Robot Operating System",
+  "description": "Learning Objectives",
+  "source": "@site/docs/chapters/modules/module-03-robotic-nervous-systems/lesson-02/intro.md",
+  "sourceDirName": "chapters/modules/module-03-robotic-nervous-systems/lesson-02",
+  "slug": "/chapters/modules/module-03-robotic-nervous-systems/lesson-02/intro",
+  "permalink": "/hackathon-book/docs/chapters/modules/module-03-robotic-nervous-systems/lesson-02/intro",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/DADAbhai-traders/hackathon-book/edit/main/docs/chapters/modules/module-03-robotic-nervous-systems/lesson-02/intro.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Lesson 1: Introduction to Robotic Nervous Systems",
+    "permalink": "/hackathon-book/docs/chapters/modules/module-03-robotic-nervous-systems/lesson-01/intro"
+  },
+  "next": {
+    "title": "Lesson 3: Advanced ROS Concepts and AI Integration",
+    "permalink": "/hackathon-book/docs/chapters/modules/module-03-robotic-nervous-systems/lesson-03/intro"
+  }
+}

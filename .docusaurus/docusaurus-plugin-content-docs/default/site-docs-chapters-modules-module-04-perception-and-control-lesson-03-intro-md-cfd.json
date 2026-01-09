@@ -1,0 +1,27 @@
+{
+  "id": "chapters/modules/module-04-perception-and-control/lesson-03/intro",
+  "title": "Lesson 3: Integration of Perception and Control Systems",
+  "description": "Learning Objectives",
+  "source": "@site/docs/chapters/modules/module-04-perception-and-control/lesson-03/intro.md",
+  "sourceDirName": "chapters/modules/module-04-perception-and-control/lesson-03",
+  "slug": "/chapters/modules/module-04-perception-and-control/lesson-03/intro",
+  "permalink": "/hackathon-book/docs/chapters/modules/module-04-perception-and-control/lesson-03/intro",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/DADAbhai-traders/hackathon-book/edit/main/docs/chapters/modules/module-04-perception-and-control/lesson-03/intro.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Lesson 2: Control Systems in Physical AI",
+    "permalink": "/hackathon-book/docs/chapters/modules/module-04-perception-and-control/lesson-02/intro"
+  },
+  "next": {
+    "title": "Lesson 1: Digital Twins in Physical AI",
+    "permalink": "/hackathon-book/docs/chapters/modules/module-05-advanced-topics/lesson-01/intro"
+  }
+}

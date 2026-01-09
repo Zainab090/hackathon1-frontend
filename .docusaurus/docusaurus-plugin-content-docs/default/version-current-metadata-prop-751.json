@@ -1,0 +1,272 @@
+{
+  "pluginId": "default",
+  "version": "current",
+  "label": "Next",
+  "banner": null,
+  "badge": false,
+  "noIndex": false,
+  "className": "docs-version-current",
+  "isLast": true,
+  "docsSidebars": {
+    "tutorialSidebar": [
+      {
+        "type": "link",
+        "label": "Introduction",
+        "href": "/hackathon-book/docs/intro",
+        "docId": "intro",
+        "unlisted": false
+      },
+      {
+        "type": "category",
+        "label": "Modules",
+        "items": [
+          {
+            "type": "category",
+            "label": "Module 1: Introduction to Physical AI",
+            "items": [
+              {
+                "type": "link",
+                "label": "Lesson 1: What is Physical AI?",
+                "href": "/hackathon-book/docs/chapters/modules/module-01-introduction-to-physical-ai/lesson-01/intro",
+                "docId": "chapters/modules/module-01-introduction-to-physical-ai/lesson-01/intro",
+                "unlisted": false
+              },
+              {
+                "type": "link",
+                "label": "Lesson 2: The Simulation-to-Real Pipeline",
+                "href": "/hackathon-book/docs/chapters/modules/module-01-introduction-to-physical-ai/lesson-02/intro",
+                "docId": "chapters/modules/module-01-introduction-to-physical-ai/lesson-02/intro",
+                "unlisted": false
+              },
+              {
+                "type": "link",
+                "label": "Lesson 3: Systems Approach to Physical AI",
+                "href": "/hackathon-book/docs/chapters/modules/module-01-introduction-to-physical-ai/lesson-03/intro",
+                "docId": "chapters/modules/module-01-introduction-to-physical-ai/lesson-03/intro",
+                "unlisted": false
+              }
+            ],
+            "collapsed": true,
+            "collapsible": true
+          },
+          {
+            "type": "category",
+            "label": "Module 2: Embodied Intelligence",
+            "items": [
+              {
+                "type": "link",
+                "label": "Lesson 1: Understanding Embodied Cognition",
+                "href": "/hackathon-book/docs/chapters/modules/module-02-embodied-intelligence/lesson-01/intro",
+                "docId": "chapters/modules/module-02-embodied-intelligence/lesson-01/intro",
+                "unlisted": false
+              },
+              {
+                "type": "link",
+                "label": "Lesson 2: Implementing Embodied Intelligence",
+                "href": "/hackathon-book/docs/chapters/modules/module-02-embodied-intelligence/lesson-02/intro",
+                "docId": "chapters/modules/module-02-embodied-intelligence/lesson-02/intro",
+                "unlisted": false
+              },
+              {
+                "type": "link",
+                "label": "Lesson 3: Challenges in Embodied Intelligence",
+                "href": "/hackathon-book/docs/chapters/modules/module-02-embodied-intelligence/lesson-03/intro",
+                "docId": "chapters/modules/module-02-embodied-intelligence/lesson-03/intro",
+                "unlisted": false
+              }
+            ],
+            "collapsed": true,
+            "collapsible": true
+          },
+          {
+            "type": "category",
+            "label": "Module 3: Robotic Nervous Systems",
+            "items": [
+              {
+                "type": "link",
+                "label": "Lesson 1: Introduction to Robotic Nervous Systems",
+                "href": "/hackathon-book/docs/chapters/modules/module-03-robotic-nervous-systems/lesson-01/intro",
+                "docId": "chapters/modules/module-03-robotic-nervous-systems/lesson-01/intro",
+                "unlisted": false
+              },
+              {
+                "type": "link",
+                "label": "Lesson 2: ROS - The Robot Operating System",
+                "href": "/hackathon-book/docs/chapters/modules/module-03-robotic-nervous-systems/lesson-02/intro",
+                "docId": "chapters/modules/module-03-robotic-nervous-systems/lesson-02/intro",
+                "unlisted": false
+              },
+              {
+                "type": "link",
+                "label": "Lesson 3: Advanced ROS Concepts and AI Integration",
+                "href": "/hackathon-book/docs/chapters/modules/module-03-robotic-nervous-systems/lesson-03/intro",
+                "docId": "chapters/modules/module-03-robotic-nervous-systems/lesson-03/intro",
+                "unlisted": false
+              }
+            ],
+            "collapsed": true,
+            "collapsible": true
+          },
+          {
+            "type": "category",
+            "label": "Module 4: Perception and Control",
+            "items": [
+              {
+                "type": "link",
+                "label": "Lesson 1: Perception Systems in Physical AI",
+                "href": "/hackathon-book/docs/chapters/modules/module-04-perception-and-control/lesson-01/intro",
+                "docId": "chapters/modules/module-04-perception-and-control/lesson-01/intro",
+                "unlisted": false
+              },
+              {
+                "type": "link",
+                "label": "Lesson 2: Control Systems in Physical AI",
+                "href": "/hackathon-book/docs/chapters/modules/module-04-perception-and-control/lesson-02/intro",
+                "docId": "chapters/modules/module-04-perception-and-control/lesson-02/intro",
+                "unlisted": false
+              },
+              {
+                "type": "link",
+                "label": "Lesson 3: Integration of Perception and Control Systems",
+                "href": "/hackathon-book/docs/chapters/modules/module-04-perception-and-control/lesson-03/intro",
+                "docId": "chapters/modules/module-04-perception-and-control/lesson-03/intro",
+                "unlisted": false
+              }
+            ],
+            "collapsed": true,
+            "collapsible": true
+          },
+          {
+            "type": "category",
+            "label": "Module 5: Advanced Topics",
+            "items": [
+              {
+                "type": "link",
+                "label": "Lesson 1: Digital Twins in Physical AI",
+                "href": "/hackathon-book/docs/chapters/modules/module-05-advanced-topics/lesson-01/intro",
+                "docId": "chapters/modules/module-05-advanced-topics/lesson-01/intro",
+                "unlisted": false
+              },
+              {
+                "type": "link",
+                "label": "Lesson 2: Large Language Models in Physical AI",
+                "href": "/hackathon-book/docs/chapters/modules/module-05-advanced-topics/lesson-02/intro",
+                "docId": "chapters/modules/module-05-advanced-topics/lesson-02/intro",
+                "unlisted": false
+              },
+              {
+                "type": "link",
+                "label": "Lesson 3: Edge Deployment for Physical AI Systems",
+                "href": "/hackathon-book/docs/chapters/modules/module-05-advanced-topics/lesson-03/intro",
+                "docId": "chapters/modules/module-05-advanced-topics/lesson-03/intro",
+                "unlisted": false
+              }
+            ],
+            "collapsed": true,
+            "collapsible": true
+          }
+        ],
+        "collapsed": true,
+        "collapsible": true
+      }
+    ]
+  },
+  "docs": {
+    "chapters/modules/module-01-introduction-to-physical-ai/lesson-01/intro": {
+      "id": "chapters/modules/module-01-introduction-to-physical-ai/lesson-01/intro",
+      "title": "Lesson 1: What is Physical AI?",
+      "description": "Learning Objectives",
+      "sidebar": "tutorialSidebar"
+    },
+    "chapters/modules/module-01-introduction-to-physical-ai/lesson-02/intro": {
+      "id": "chapters/modules/module-01-introduction-to-physical-ai/lesson-02/intro",
+      "title": "Lesson 2: The Simulation-to-Real Pipeline",
+      "description": "Learning Objectives",
+      "sidebar": "tutorialSidebar"
+    },
+    "chapters/modules/module-01-introduction-to-physical-ai/lesson-03/intro": {
+      "id": "chapters/modules/module-01-introduction-to-physical-ai/lesson-03/intro",
+      "title": "Lesson 3: Systems Approach to Physical AI",
+      "description": "Learning Objectives",
+      "sidebar": "tutorialSidebar"
+    },
+    "chapters/modules/module-02-embodied-intelligence/lesson-01/intro": {
+      "id": "chapters/modules/module-02-embodied-intelligence/lesson-01/intro",
+      "title": "Lesson 1: Understanding Embodied Cognition",
+      "description": "Learning Objectives",
+      "sidebar": "tutorialSidebar"
+    },
+    "chapters/modules/module-02-embodied-intelligence/lesson-02/intro": {
+      "id": "chapters/modules/module-02-embodied-intelligence/lesson-02/intro",
+      "title": "Lesson 2: Implementing Embodied Intelligence",
+      "description": "Learning Objectives",
+      "sidebar": "tutorialSidebar"
+    },
+    "chapters/modules/module-02-embodied-intelligence/lesson-03/intro": {
+      "id": "chapters/modules/module-02-embodied-intelligence/lesson-03/intro",
+      "title": "Lesson 3: Challenges in Embodied Intelligence",
+      "description": "Learning Objectives",
+      "sidebar": "tutorialSidebar"
+    },
+    "chapters/modules/module-03-robotic-nervous-systems/lesson-01/intro": {
+      "id": "chapters/modules/module-03-robotic-nervous-systems/lesson-01/intro",
+      "title": "Lesson 1: Introduction to Robotic Nervous Systems",
+      "description": "Learning Objectives",
+      "sidebar": "tutorialSidebar"
+    },
+    "chapters/modules/module-03-robotic-nervous-systems/lesson-02/intro": {
+      "id": "chapters/modules/module-03-robotic-nervous-systems/lesson-02/intro",
+      "title": "Lesson 2: ROS - The Robot Operating System",
+      "description": "Learning Objectives",
+      "sidebar": "tutorialSidebar"
+    },
+    "chapters/modules/module-03-robotic-nervous-systems/lesson-03/intro": {
+      "id": "chapters/modules/module-03-robotic-nervous-systems/lesson-03/intro",
+      "title": "Lesson 3: Advanced ROS Concepts and AI Integration",
+      "description": "Learning Objectives",
+      "sidebar": "tutorialSidebar"
+    },
+    "chapters/modules/module-04-perception-and-control/lesson-01/intro": {
+      "id": "chapters/modules/module-04-perception-and-control/lesson-01/intro",
+      "title": "Lesson 1: Perception Systems in Physical AI",
+      "description": "Learning Objectives",
+      "sidebar": "tutorialSidebar"
+    },
+    "chapters/modules/module-04-perception-and-control/lesson-02/intro": {
+      "id": "chapters/modules/module-04-perception-and-control/lesson-02/intro",
+      "title": "Lesson 2: Control Systems in Physical AI",
+      "description": "Learning Objectives",
+      "sidebar": "tutorialSidebar"
+    },
+    "chapters/modules/module-04-perception-and-control/lesson-03/intro": {
+      "id": "chapters/modules/module-04-perception-and-control/lesson-03/intro",
+      "title": "Lesson 3: Integration of Perception and Control Systems",
+      "description": "Learning Objectives",
+      "sidebar": "tutorialSidebar"
+    },
+    "chapters/modules/module-05-advanced-topics/lesson-01/intro": {
+      "id": "chapters/modules/module-05-advanced-topics/lesson-01/intro",
+      "title": "Lesson 1: Digital Twins in Physical AI",
+      "description": "Learning Objectives",
+      "sidebar": "tutorialSidebar"
+    },
+    "chapters/modules/module-05-advanced-topics/lesson-02/intro": {
+      "id": "chapters/modules/module-05-advanced-topics/lesson-02/intro",
+      "title": "Lesson 2: Large Language Models in Physical AI",
+      "description": "Learning Objectives",
+      "sidebar": "tutorialSidebar"
+    },
+    "chapters/modules/module-05-advanced-topics/lesson-03/intro": {
+      "id": "chapters/modules/module-05-advanced-topics/lesson-03/intro",
+      "title": "Lesson 3: Edge Deployment for Physical AI Systems",
+      "description": "Learning Objectives",
+      "sidebar": "tutorialSidebar"
+    },
+    "intro": {
+      "id": "intro",
+      "title": "Introduction",
+      "description": "This is the introduction to the AI-Native Technical Textbook on Physical AI & Humanoid Robotics.",
+      "sidebar": "tutorialSidebar"
+    }
+  }
+}

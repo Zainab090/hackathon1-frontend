@@ -1,0 +1,28 @@
+{
+  "id": "chapters/sensors-and-perception",
+  "title": "Chapter 2: Sensors and Perception",
+  "description": "Introduction",
+  "source": "@site/docs/chapters/sensors-and-perception.md",
+  "sourceDirName": "chapters",
+  "slug": "/chapters/sensors-and-perception",
+  "permalink": "/hackathon-book/docs/chapters/sensors-and-perception",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/DADAbhai-traders/hackathon-book/edit/main/docs/chapters/sensors-and-perception.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "Chapter 2: Sensors and Perception"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Chapter 3: Robotic Nervous Systems",
+    "permalink": "/hackathon-book/docs/chapters/robotic-nervous-systems/system"
+  },
+  "next": {
+    "title": "Chapter 3: Cognition and Decision Making",
+    "permalink": "/hackathon-book/docs/chapters/cognition-and-decision-making"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "chapters/modules/module-02-embodied-intelligence/lesson-03/intro",
+  "title": "Lesson 3: Challenges in Embodied Intelligence",
+  "description": "Learning Objectives",
+  "source": "@site/docs/chapters/modules/module-02-embodied-intelligence/lesson-03/intro.md",
+  "sourceDirName": "chapters/modules/module-02-embodied-intelligence/lesson-03",
+  "slug": "/chapters/modules/module-02-embodied-intelligence/lesson-03/intro",
+  "permalink": "/hackathon-book/docs/chapters/modules/module-02-embodied-intelligence/lesson-03/intro",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/DADAbhai-traders/hackathon-book/edit/main/docs/chapters/modules/module-02-embodied-intelligence/lesson-03/intro.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Lesson 2: Implementing Embodied Intelligence",
+    "permalink": "/hackathon-book/docs/chapters/modules/module-02-embodied-intelligence/lesson-02/intro"
+  },
+  "next": {
+    "title": "Lesson 1: Introduction to Robotic Nervous Systems",
+    "permalink": "/hackathon-book/docs/chapters/modules/module-03-robotic-nervous-systems/lesson-01/intro"
+  }
+}

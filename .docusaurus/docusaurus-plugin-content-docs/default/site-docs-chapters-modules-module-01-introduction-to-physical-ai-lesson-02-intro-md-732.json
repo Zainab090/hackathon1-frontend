@@ -1,0 +1,27 @@
+{
+  "id": "chapters/modules/module-01-introduction-to-physical-ai/lesson-02/intro",
+  "title": "Lesson 2: The Simulation-to-Real Pipeline",
+  "description": "Learning Objectives",
+  "source": "@site/docs/chapters/modules/module-01-introduction-to-physical-ai/lesson-02/intro.md",
+  "sourceDirName": "chapters/modules/module-01-introduction-to-physical-ai/lesson-02",
+  "slug": "/chapters/modules/module-01-introduction-to-physical-ai/lesson-02/intro",
+  "permalink": "/hackathon-book/docs/chapters/modules/module-01-introduction-to-physical-ai/lesson-02/intro",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/DADAbhai-traders/hackathon-book/edit/main/docs/chapters/modules/module-01-introduction-to-physical-ai/lesson-02/intro.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Lesson 1: What is Physical AI?",
+    "permalink": "/hackathon-book/docs/chapters/modules/module-01-introduction-to-physical-ai/lesson-01/intro"
+  },
+  "next": {
+    "title": "Lesson 3: Systems Approach to Physical AI",
+    "permalink": "/hackathon-book/docs/chapters/modules/module-01-introduction-to-physical-ai/lesson-03/intro"
+  }
+}

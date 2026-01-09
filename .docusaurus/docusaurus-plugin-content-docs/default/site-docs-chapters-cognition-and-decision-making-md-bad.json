@@ -1,0 +1,28 @@
+{
+  "id": "chapters/cognition-and-decision-making",
+  "title": "Chapter 3: Cognition and Decision Making",
+  "description": "Introduction",
+  "source": "@site/docs/chapters/cognition-and-decision-making.md",
+  "sourceDirName": "chapters",
+  "slug": "/chapters/cognition-and-decision-making",
+  "permalink": "/hackathon-book/docs/chapters/cognition-and-decision-making",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/DADAbhai-traders/hackathon-book/edit/main/docs/chapters/cognition-and-decision-making.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3,
+    "title": "Chapter 3: Cognition and Decision Making"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Chapter 2: Sensors and Perception",
+    "permalink": "/hackathon-book/docs/chapters/sensors-and-perception"
+  },
+  "next": {
+    "title": "Chapter 4: Control and Actuation",
+    "permalink": "/hackathon-book/docs/chapters/control-and-actuation"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "chapters/modules/module-05-advanced-topics/lesson-03/intro",
+  "title": "Lesson 3: Edge Deployment for Physical AI Systems",
+  "description": "Learning Objectives",
+  "source": "@site/docs/chapters/modules/module-05-advanced-topics/lesson-03/intro.md",
+  "sourceDirName": "chapters/modules/module-05-advanced-topics/lesson-03",
+  "slug": "/chapters/modules/module-05-advanced-topics/lesson-03/intro",
+  "permalink": "/hackathon-book/docs/chapters/modules/module-05-advanced-topics/lesson-03/intro",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/DADAbhai-traders/hackathon-book/edit/main/docs/chapters/modules/module-05-advanced-topics/lesson-03/intro.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Lesson 2: Large Language Models in Physical AI",
+    "permalink": "/hackathon-book/docs/chapters/modules/module-05-advanced-topics/lesson-02/intro"
+  }
+}

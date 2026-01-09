@@ -1,0 +1,24 @@
+{
+  "id": "chapters/robotic-nervous-systems/system",
+  "title": "Chapter 3: Robotic Nervous Systems",
+  "description": "The Biological Inspiration",
+  "source": "@site/docs/chapters/03-robotic-nervous-systems/system.md",
+  "sourceDirName": "chapters/03-robotic-nervous-systems",
+  "slug": "/chapters/robotic-nervous-systems/system",
+  "permalink": "/hackathon-book/docs/chapters/robotic-nervous-systems/system",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/DADAbhai-traders/hackathon-book/edit/main/docs/chapters/03-robotic-nervous-systems/system.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Chapter 2: Embodied Intelligence Fundamentals",
+    "permalink": "/hackathon-book/docs/chapters/embodied-intelligence/fundamentals"
+  },
+  "next": {
+    "title": "Chapter 2: Sensors and Perception",
+    "permalink": "/hackathon-book/docs/chapters/sensors-and-perception"
+  }
+}

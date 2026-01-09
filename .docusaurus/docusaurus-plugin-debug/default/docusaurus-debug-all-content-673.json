@@ -1,0 +1,723 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "loadedVersions": [
+        {
+          "versionName": "current",
+          "label": "Next",
+          "banner": null,
+          "badge": false,
+          "noIndex": false,
+          "className": "docs-version-current",
+          "path": "/hackathon-book/docs",
+          "tagsPath": "/hackathon-book/docs/tags",
+          "editUrl": "https://github.com/DADAbhai-traders/hackathon-book/edit/main/docs",
+          "editUrlLocalized": "https://github.com/DADAbhai-traders/hackathon-book/edit/main/i18n/en/docusaurus-plugin-content-docs/current",
+          "isLast": true,
+          "routePriority": -1,
+          "sidebarFilePath": "C:\\Users\\DADAbhai.traders\\Desktop\\hackathon book\\docusaurus\\sidebars.js",
+          "contentPath": "C:\\Users\\DADAbhai.traders\\Desktop\\hackathon book\\docusaurus\\docs",
+          "contentPathLocalized": "C:\\Users\\DADAbhai.traders\\Desktop\\hackathon book\\docusaurus\\i18n\\en\\docusaurus-plugin-content-docs\\current",
+          "docs": [
+            {
+              "id": "chapters/modules/module-01-introduction-to-physical-ai/lesson-01/intro",
+              "title": "Lesson 1: What is Physical AI?",
+              "description": "Learning Objectives",
+              "source": "@site/docs/chapters/modules/module-01-introduction-to-physical-ai/lesson-01/intro.md",
+              "sourceDirName": "chapters/modules/module-01-introduction-to-physical-ai/lesson-01",
+              "slug": "/chapters/modules/module-01-introduction-to-physical-ai/lesson-01/intro",
+              "permalink": "/hackathon-book/docs/chapters/modules/module-01-introduction-to-physical-ai/lesson-01/intro",
+              "draft": false,
+              "unlisted": false,
+              "editUrl": "https://github.com/DADAbhai-traders/hackathon-book/edit/main/docs/chapters/modules/module-01-introduction-to-physical-ai/lesson-01/intro.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 1,
+              "frontMatter": {
+                "sidebar_position": 1
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Introduction",
+                "permalink": "/hackathon-book/docs/intro"
+              },
+              "next": {
+                "title": "Lesson 2: The Simulation-to-Real Pipeline",
+                "permalink": "/hackathon-book/docs/chapters/modules/module-01-introduction-to-physical-ai/lesson-02/intro"
+              }
+            },
+            {
+              "id": "chapters/modules/module-01-introduction-to-physical-ai/lesson-02/intro",
+              "title": "Lesson 2: The Simulation-to-Real Pipeline",
+              "description": "Learning Objectives",
+              "source": "@site/docs/chapters/modules/module-01-introduction-to-physical-ai/lesson-02/intro.md",
+              "sourceDirName": "chapters/modules/module-01-introduction-to-physical-ai/lesson-02",
+              "slug": "/chapters/modules/module-01-introduction-to-physical-ai/lesson-02/intro",
+              "permalink": "/hackathon-book/docs/chapters/modules/module-01-introduction-to-physical-ai/lesson-02/intro",
+              "draft": false,
+              "unlisted": false,
+              "editUrl": "https://github.com/DADAbhai-traders/hackathon-book/edit/main/docs/chapters/modules/module-01-introduction-to-physical-ai/lesson-02/intro.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 2,
+              "frontMatter": {
+                "sidebar_position": 2
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Lesson 1: What is Physical AI?",
+                "permalink": "/hackathon-book/docs/chapters/modules/module-01-introduction-to-physical-ai/lesson-01/intro"
+              },
+              "next": {
+                "title": "Lesson 3: Systems Approach to Physical AI",
+                "permalink": "/hackathon-book/docs/chapters/modules/module-01-introduction-to-physical-ai/lesson-03/intro"
+              }
+            },
+            {
+              "id": "chapters/modules/module-01-introduction-to-physical-ai/lesson-03/intro",
+              "title": "Lesson 3: Systems Approach to Physical AI",
+              "description": "Learning Objectives",
+              "source": "@site/docs/chapters/modules/module-01-introduction-to-physical-ai/lesson-03/intro.md",
+              "sourceDirName": "chapters/modules/module-01-introduction-to-physical-ai/lesson-03",
+              "slug": "/chapters/modules/module-01-introduction-to-physical-ai/lesson-03/intro",
+              "permalink": "/hackathon-book/docs/chapters/modules/module-01-introduction-to-physical-ai/lesson-03/intro",
+              "draft": false,
+              "unlisted": false,
+              "editUrl": "https://github.com/DADAbhai-traders/hackathon-book/edit/main/docs/chapters/modules/module-01-introduction-to-physical-ai/lesson-03/intro.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 3,
+              "frontMatter": {
+                "sidebar_position": 3
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Lesson 2: The Simulation-to-Real Pipeline",
+                "permalink": "/hackathon-book/docs/chapters/modules/module-01-introduction-to-physical-ai/lesson-02/intro"
+              },
+              "next": {
+                "title": "Lesson 1: Understanding Embodied Cognition",
+                "permalink": "/hackathon-book/docs/chapters/modules/module-02-embodied-intelligence/lesson-01/intro"
+              }
+            },
+            {
+              "id": "chapters/modules/module-02-embodied-intelligence/lesson-01/intro",
+              "title": "Lesson 1: Understanding Embodied Cognition",
+              "description": "Learning Objectives",
+              "source": "@site/docs/chapters/modules/module-02-embodied-intelligence/lesson-01/intro.md",
+              "sourceDirName": "chapters/modules/module-02-embodied-intelligence/lesson-01",
+              "slug": "/chapters/modules/module-02-embodied-intelligence/lesson-01/intro",
+              "permalink": "/hackathon-book/docs/chapters/modules/module-02-embodied-intelligence/lesson-01/intro",
+              "draft": false,
+              "unlisted": false,
+              "editUrl": "https://github.com/DADAbhai-traders/hackathon-book/edit/main/docs/chapters/modules/module-02-embodied-intelligence/lesson-01/intro.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 1,
+              "frontMatter": {
+                "sidebar_position": 1
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Lesson 3: Systems Approach to Physical AI",
+                "permalink": "/hackathon-book/docs/chapters/modules/module-01-introduction-to-physical-ai/lesson-03/intro"
+              },
+              "next": {
+                "title": "Lesson 2: Implementing Embodied Intelligence",
+                "permalink": "/hackathon-book/docs/chapters/modules/module-02-embodied-intelligence/lesson-02/intro"
+              }
+            },
+            {
+              "id": "chapters/modules/module-02-embodied-intelligence/lesson-02/intro",
+              "title": "Lesson 2: Implementing Embodied Intelligence",
+              "description": "Learning Objectives",
+              "source": "@site/docs/chapters/modules/module-02-embodied-intelligence/lesson-02/intro.md",
+              "sourceDirName": "chapters/modules/module-02-embodied-intelligence/lesson-02",
+              "slug": "/chapters/modules/module-02-embodied-intelligence/lesson-02/intro",
+              "permalink": "/hackathon-book/docs/chapters/modules/module-02-embodied-intelligence/lesson-02/intro",
+              "draft": false,
+              "unlisted": false,
+              "editUrl": "https://github.com/DADAbhai-traders/hackathon-book/edit/main/docs/chapters/modules/module-02-embodied-intelligence/lesson-02/intro.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 2,
+              "frontMatter": {
+                "sidebar_position": 2
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Lesson 1: Understanding Embodied Cognition",
+                "permalink": "/hackathon-book/docs/chapters/modules/module-02-embodied-intelligence/lesson-01/intro"
+              },
+              "next": {
+                "title": "Lesson 3: Challenges in Embodied Intelligence",
+                "permalink": "/hackathon-book/docs/chapters/modules/module-02-embodied-intelligence/lesson-03/intro"
+              }
+            },
+            {
+              "id": "chapters/modules/module-02-embodied-intelligence/lesson-03/intro",
+              "title": "Lesson 3: Challenges in Embodied Intelligence",
+              "description": "Learning Objectives",
+              "source": "@site/docs/chapters/modules/module-02-embodied-intelligence/lesson-03/intro.md",
+              "sourceDirName": "chapters/modules/module-02-embodied-intelligence/lesson-03",
+              "slug": "/chapters/modules/module-02-embodied-intelligence/lesson-03/intro",
+              "permalink": "/hackathon-book/docs/chapters/modules/module-02-embodied-intelligence/lesson-03/intro",
+              "draft": false,
+              "unlisted": false,
+              "editUrl": "https://github.com/DADAbhai-traders/hackathon-book/edit/main/docs/chapters/modules/module-02-embodied-intelligence/lesson-03/intro.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 3,
+              "frontMatter": {
+                "sidebar_position": 3
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Lesson 2: Implementing Embodied Intelligence",
+                "permalink": "/hackathon-book/docs/chapters/modules/module-02-embodied-intelligence/lesson-02/intro"
+              },
+              "next": {
+                "title": "Lesson 1: Introduction to Robotic Nervous Systems",
+                "permalink": "/hackathon-book/docs/chapters/modules/module-03-robotic-nervous-systems/lesson-01/intro"
+              }
+            },
+            {
+              "id": "chapters/modules/module-03-robotic-nervous-systems/lesson-01/intro",
+              "title": "Lesson 1: Introduction to Robotic Nervous Systems",
+              "description": "Learning Objectives",
+              "source": "@site/docs/chapters/modules/module-03-robotic-nervous-systems/lesson-01/intro.md",
+              "sourceDirName": "chapters/modules/module-03-robotic-nervous-systems/lesson-01",
+              "slug": "/chapters/modules/module-03-robotic-nervous-systems/lesson-01/intro",
+              "permalink": "/hackathon-book/docs/chapters/modules/module-03-robotic-nervous-systems/lesson-01/intro",
+              "draft": false,
+              "unlisted": false,
+              "editUrl": "https://github.com/DADAbhai-traders/hackathon-book/edit/main/docs/chapters/modules/module-03-robotic-nervous-systems/lesson-01/intro.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 1,
+              "frontMatter": {
+                "sidebar_position": 1
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Lesson 3: Challenges in Embodied Intelligence",
+                "permalink": "/hackathon-book/docs/chapters/modules/module-02-embodied-intelligence/lesson-03/intro"
+              },
+              "next": {
+                "title": "Lesson 2: ROS - The Robot Operating System",
+                "permalink": "/hackathon-book/docs/chapters/modules/module-03-robotic-nervous-systems/lesson-02/intro"
+              }
+            },
+            {
+              "id": "chapters/modules/module-03-robotic-nervous-systems/lesson-02/intro",
+              "title": "Lesson 2: ROS - The Robot Operating System",
+              "description": "Learning Objectives",
+              "source": "@site/docs/chapters/modules/module-03-robotic-nervous-systems/lesson-02/intro.md",
+              "sourceDirName": "chapters/modules/module-03-robotic-nervous-systems/lesson-02",
+              "slug": "/chapters/modules/module-03-robotic-nervous-systems/lesson-02/intro",
+              "permalink": "/hackathon-book/docs/chapters/modules/module-03-robotic-nervous-systems/lesson-02/intro",
+              "draft": false,
+              "unlisted": false,
+              "editUrl": "https://github.com/DADAbhai-traders/hackathon-book/edit/main/docs/chapters/modules/module-03-robotic-nervous-systems/lesson-02/intro.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 2,
+              "frontMatter": {
+                "sidebar_position": 2
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Lesson 1: Introduction to Robotic Nervous Systems",
+                "permalink": "/hackathon-book/docs/chapters/modules/module-03-robotic-nervous-systems/lesson-01/intro"
+              },
+              "next": {
+                "title": "Lesson 3: Advanced ROS Concepts and AI Integration",
+                "permalink": "/hackathon-book/docs/chapters/modules/module-03-robotic-nervous-systems/lesson-03/intro"
+              }
+            },
+            {
+              "id": "chapters/modules/module-03-robotic-nervous-systems/lesson-03/intro",
+              "title": "Lesson 3: Advanced ROS Concepts and AI Integration",
+              "description": "Learning Objectives",
+              "source": "@site/docs/chapters/modules/module-03-robotic-nervous-systems/lesson-03/intro.md",
+              "sourceDirName": "chapters/modules/module-03-robotic-nervous-systems/lesson-03",
+              "slug": "/chapters/modules/module-03-robotic-nervous-systems/lesson-03/intro",
+              "permalink": "/hackathon-book/docs/chapters/modules/module-03-robotic-nervous-systems/lesson-03/intro",
+              "draft": false,
+              "unlisted": false,
+              "editUrl": "https://github.com/DADAbhai-traders/hackathon-book/edit/main/docs/chapters/modules/module-03-robotic-nervous-systems/lesson-03/intro.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 3,
+              "frontMatter": {
+                "sidebar_position": 3
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Lesson 2: ROS - The Robot Operating System",
+                "permalink": "/hackathon-book/docs/chapters/modules/module-03-robotic-nervous-systems/lesson-02/intro"
+              },
+              "next": {
+                "title": "Lesson 1: Perception Systems in Physical AI",
+                "permalink": "/hackathon-book/docs/chapters/modules/module-04-perception-and-control/lesson-01/intro"
+              }
+            },
+            {
+              "id": "chapters/modules/module-04-perception-and-control/lesson-01/intro",
+              "title": "Lesson 1: Perception Systems in Physical AI",
+              "description": "Learning Objectives",
+              "source": "@site/docs/chapters/modules/module-04-perception-and-control/lesson-01/intro.md",
+              "sourceDirName": "chapters/modules/module-04-perception-and-control/lesson-01",
+              "slug": "/chapters/modules/module-04-perception-and-control/lesson-01/intro",
+              "permalink": "/hackathon-book/docs/chapters/modules/module-04-perception-and-control/lesson-01/intro",
+              "draft": false,
+              "unlisted": false,
+              "editUrl": "https://github.com/DADAbhai-traders/hackathon-book/edit/main/docs/chapters/modules/module-04-perception-and-control/lesson-01/intro.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 1,
+              "frontMatter": {
+                "sidebar_position": 1
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Lesson 3: Advanced ROS Concepts and AI Integration",
+                "permalink": "/hackathon-book/docs/chapters/modules/module-03-robotic-nervous-systems/lesson-03/intro"
+              },
+              "next": {
+                "title": "Lesson 2: Control Systems in Physical AI",
+                "permalink": "/hackathon-book/docs/chapters/modules/module-04-perception-and-control/lesson-02/intro"
+              }
+            },
+            {
+              "id": "chapters/modules/module-04-perception-and-control/lesson-02/intro",
+              "title": "Lesson 2: Control Systems in Physical AI",
+              "description": "Learning Objectives",
+              "source": "@site/docs/chapters/modules/module-04-perception-and-control/lesson-02/intro.md",
+              "sourceDirName": "chapters/modules/module-04-perception-and-control/lesson-02",
+              "slug": "/chapters/modules/module-04-perception-and-control/lesson-02/intro",
+              "permalink": "/hackathon-book/docs/chapters/modules/module-04-perception-and-control/lesson-02/intro",
+              "draft": false,
+              "unlisted": false,
+              "editUrl": "https://github.com/DADAbhai-traders/hackathon-book/edit/main/docs/chapters/modules/module-04-perception-and-control/lesson-02/intro.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 2,
+              "frontMatter": {
+                "sidebar_position": 2
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Lesson 1: Perception Systems in Physical AI",
+                "permalink": "/hackathon-book/docs/chapters/modules/module-04-perception-and-control/lesson-01/intro"
+              },
+              "next": {
+                "title": "Lesson 3: Integration of Perception and Control Systems",
+                "permalink": "/hackathon-book/docs/chapters/modules/module-04-perception-and-control/lesson-03/intro"
+              }
+            },
+            {
+              "id": "chapters/modules/module-04-perception-and-control/lesson-03/intro",
+              "title": "Lesson 3: Integration of Perception and Control Systems",
+              "description": "Learning Objectives",
+              "source": "@site/docs/chapters/modules/module-04-perception-and-control/lesson-03/intro.md",
+              "sourceDirName": "chapters/modules/module-04-perception-and-control/lesson-03",
+              "slug": "/chapters/modules/module-04-perception-and-control/lesson-03/intro",
+              "permalink": "/hackathon-book/docs/chapters/modules/module-04-perception-and-control/lesson-03/intro",
+              "draft": false,
+              "unlisted": false,
+              "editUrl": "https://github.com/DADAbhai-traders/hackathon-book/edit/main/docs/chapters/modules/module-04-perception-and-control/lesson-03/intro.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 3,
+              "frontMatter": {
+                "sidebar_position": 3
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Lesson 2: Control Systems in Physical AI",
+                "permalink": "/hackathon-book/docs/chapters/modules/module-04-perception-and-control/lesson-02/intro"
+              },
+              "next": {
+                "title": "Lesson 1: Digital Twins in Physical AI",
+                "permalink": "/hackathon-book/docs/chapters/modules/module-05-advanced-topics/lesson-01/intro"
+              }
+            },
+            {
+              "id": "chapters/modules/module-05-advanced-topics/lesson-01/intro",
+              "title": "Lesson 1: Digital Twins in Physical AI",
+              "description": "Learning Objectives",
+              "source": "@site/docs/chapters/modules/module-05-advanced-topics/lesson-01/intro.md",
+              "sourceDirName": "chapters/modules/module-05-advanced-topics/lesson-01",
+              "slug": "/chapters/modules/module-05-advanced-topics/lesson-01/intro",
+              "permalink": "/hackathon-book/docs/chapters/modules/module-05-advanced-topics/lesson-01/intro",
+              "draft": false,
+              "unlisted": false,
+              "editUrl": "https://github.com/DADAbhai-traders/hackathon-book/edit/main/docs/chapters/modules/module-05-advanced-topics/lesson-01/intro.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 1,
+              "frontMatter": {
+                "sidebar_position": 1
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Lesson 3: Integration of Perception and Control Systems",
+                "permalink": "/hackathon-book/docs/chapters/modules/module-04-perception-and-control/lesson-03/intro"
+              },
+              "next": {
+                "title": "Lesson 2: Large Language Models in Physical AI",
+                "permalink": "/hackathon-book/docs/chapters/modules/module-05-advanced-topics/lesson-02/intro"
+              }
+            },
+            {
+              "id": "chapters/modules/module-05-advanced-topics/lesson-02/intro",
+              "title": "Lesson 2: Large Language Models in Physical AI",
+              "description": "Learning Objectives",
+              "source": "@site/docs/chapters/modules/module-05-advanced-topics/lesson-02/intro.md",
+              "sourceDirName": "chapters/modules/module-05-advanced-topics/lesson-02",
+              "slug": "/chapters/modules/module-05-advanced-topics/lesson-02/intro",
+              "permalink": "/hackathon-book/docs/chapters/modules/module-05-advanced-topics/lesson-02/intro",
+              "draft": false,
+              "unlisted": false,
+              "editUrl": "https://github.com/DADAbhai-traders/hackathon-book/edit/main/docs/chapters/modules/module-05-advanced-topics/lesson-02/intro.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 2,
+              "frontMatter": {
+                "sidebar_position": 2
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Lesson 1: Digital Twins in Physical AI",
+                "permalink": "/hackathon-book/docs/chapters/modules/module-05-advanced-topics/lesson-01/intro"
+              },
+              "next": {
+                "title": "Lesson 3: Edge Deployment for Physical AI Systems",
+                "permalink": "/hackathon-book/docs/chapters/modules/module-05-advanced-topics/lesson-03/intro"
+              }
+            },
+            {
+              "id": "chapters/modules/module-05-advanced-topics/lesson-03/intro",
+              "title": "Lesson 3: Edge Deployment for Physical AI Systems",
+              "description": "Learning Objectives",
+              "source": "@site/docs/chapters/modules/module-05-advanced-topics/lesson-03/intro.md",
+              "sourceDirName": "chapters/modules/module-05-advanced-topics/lesson-03",
+              "slug": "/chapters/modules/module-05-advanced-topics/lesson-03/intro",
+              "permalink": "/hackathon-book/docs/chapters/modules/module-05-advanced-topics/lesson-03/intro",
+              "draft": false,
+              "unlisted": false,
+              "editUrl": "https://github.com/DADAbhai-traders/hackathon-book/edit/main/docs/chapters/modules/module-05-advanced-topics/lesson-03/intro.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 3,
+              "frontMatter": {
+                "sidebar_position": 3
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Lesson 2: Large Language Models in Physical AI",
+                "permalink": "/hackathon-book/docs/chapters/modules/module-05-advanced-topics/lesson-02/intro"
+              }
+            },
+            {
+              "id": "intro",
+              "title": "Introduction",
+              "description": "This is the introduction to the AI-Native Technical Textbook on Physical AI & Humanoid Robotics.",
+              "source": "@site/docs/intro.md",
+              "sourceDirName": ".",
+              "slug": "/intro",
+              "permalink": "/hackathon-book/docs/intro",
+              "draft": false,
+              "unlisted": false,
+              "editUrl": "https://github.com/DADAbhai-traders/hackathon-book/edit/main/docs/intro.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 1,
+              "frontMatter": {
+                "sidebar_position": 1
+              },
+              "sidebar": "tutorialSidebar",
+              "next": {
+                "title": "Lesson 1: What is Physical AI?",
+                "permalink": "/hackathon-book/docs/chapters/modules/module-01-introduction-to-physical-ai/lesson-01/intro"
+              }
+            }
+          ],
+          "drafts": [],
+          "sidebars": {
+            "tutorialSidebar": [
+              {
+                "type": "doc",
+                "id": "intro"
+              },
+              {
+                "type": "category",
+                "label": "Modules",
+                "items": [
+                  {
+                    "type": "category",
+                    "label": "Module 1: Introduction to Physical AI",
+                    "items": [
+                      {
+                        "type": "doc",
+                        "id": "chapters/modules/module-01-introduction-to-physical-ai/lesson-01/intro"
+                      },
+                      {
+                        "type": "doc",
+                        "id": "chapters/modules/module-01-introduction-to-physical-ai/lesson-02/intro"
+                      },
+                      {
+                        "type": "doc",
+                        "id": "chapters/modules/module-01-introduction-to-physical-ai/lesson-03/intro"
+                      }
+                    ],
+                    "collapsed": true,
+                    "collapsible": true
+                  },
+                  {
+                    "type": "category",
+                    "label": "Module 2: Embodied Intelligence",
+                    "items": [
+                      {
+                        "type": "doc",
+                        "id": "chapters/modules/module-02-embodied-intelligence/lesson-01/intro"
+                      },
+                      {
+                        "type": "doc",
+                        "id": "chapters/modules/module-02-embodied-intelligence/lesson-02/intro"
+                      },
+                      {
+                        "type": "doc",
+                        "id": "chapters/modules/module-02-embodied-intelligence/lesson-03/intro"
+                      }
+                    ],
+                    "collapsed": true,
+                    "collapsible": true
+                  },
+                  {
+                    "type": "category",
+                    "label": "Module 3: Robotic Nervous Systems",
+                    "items": [
+                      {
+                        "type": "doc",
+                        "id": "chapters/modules/module-03-robotic-nervous-systems/lesson-01/intro"
+                      },
+                      {
+                        "type": "doc",
+                        "id": "chapters/modules/module-03-robotic-nervous-systems/lesson-02/intro"
+                      },
+                      {
+                        "type": "doc",
+                        "id": "chapters/modules/module-03-robotic-nervous-systems/lesson-03/intro"
+                      }
+                    ],
+                    "collapsed": true,
+                    "collapsible": true
+                  },
+                  {
+                    "type": "category",
+                    "label": "Module 4: Perception and Control",
+                    "items": [
+                      {
+                        "type": "doc",
+                        "id": "chapters/modules/module-04-perception-and-control/lesson-01/intro"
+                      },
+                      {
+                        "type": "doc",
+                        "id": "chapters/modules/module-04-perception-and-control/lesson-02/intro"
+                      },
+                      {
+                        "type": "doc",
+                        "id": "chapters/modules/module-04-perception-and-control/lesson-03/intro"
+                      }
+                    ],
+                    "collapsed": true,
+                    "collapsible": true
+                  },
+                  {
+                    "type": "category",
+                    "label": "Module 5: Advanced Topics",
+                    "items": [
+                      {
+                        "type": "doc",
+                        "id": "chapters/modules/module-05-advanced-topics/lesson-01/intro"
+                      },
+                      {
+                        "type": "doc",
+                        "id": "chapters/modules/module-05-advanced-topics/lesson-02/intro"
+                      },
+                      {
+                        "type": "doc",
+                        "id": "chapters/modules/module-05-advanced-topics/lesson-03/intro"
+                      }
+                    ],
+                    "collapsed": true,
+                    "collapsible": true
+                  }
+                ],
+                "collapsed": true,
+                "collapsible": true
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "docusaurus-plugin-content-blog": {
+    "default": {
+      "blogSidebarTitle": "Recent posts",
+      "blogPosts": [
+        {
+          "id": "/2025/01/01/welcome",
+          "metadata": {
+            "permalink": "/hackathon-book/blog/2025/01/01/welcome",
+            "editUrl": "https://github.com/DADAbhai-traders/hackathon-book/edit/main/blog/2025-01-01-welcome.md",
+            "source": "@site/blog/2025-01-01-welcome.md",
+            "title": "Welcome to the Physical AI Textbook Blog",
+            "description": "Welcome to the official blog for the AI-Native Technical Textbook on Physical AI & Humanoid Robotics.",
+            "date": "2025-01-01T00:00:00.000Z",
+            "formattedDate": "January 1, 2025",
+            "tags": [
+              {
+                "label": "physical-ai",
+                "permalink": "/hackathon-book/blog/tags/physical-ai"
+              },
+              {
+                "label": "robotics",
+                "permalink": "/hackathon-book/blog/tags/robotics"
+              },
+              {
+                "label": "textbook",
+                "permalink": "/hackathon-book/blog/tags/textbook"
+              }
+            ],
+            "readingTime": 0.225,
+            "hasTruncateMarker": false,
+            "authors": [],
+            "frontMatter": {
+              "title": "Welcome to the Physical AI Textbook Blog",
+              "tags": [
+                "physical-ai",
+                "robotics",
+                "textbook"
+              ]
+            },
+            "unlisted": false
+          },
+          "content": "Welcome to the official blog for the AI-Native Technical Textbook on Physical AI & Humanoid Robotics.\n\nThis blog will feature updates about the textbook, insights into Physical AI concepts, and practical examples of implementing robotics systems with modern AI techniques.\n\nStay tuned for more content!"
+        }
+      ],
+      "blogListPaginated": [
+        {
+          "items": [
+            "/2025/01/01/welcome"
+          ],
+          "metadata": {
+            "permalink": "/hackathon-book/blog",
+            "page": 1,
+            "postsPerPage": 10,
+            "totalPages": 1,
+            "totalCount": 1,
+            "blogDescription": "Blog",
+            "blogTitle": "Blog"
+          }
+        }
+      ],
+      "blogTags": {
+        "/hackathon-book/blog/tags/physical-ai": {
+          "label": "physical-ai",
+          "items": [
+            "/2025/01/01/welcome"
+          ],
+          "permalink": "/hackathon-book/blog/tags/physical-ai",
+          "pages": [
+            {
+              "items": [
+                "/2025/01/01/welcome"
+              ],
+              "metadata": {
+                "permalink": "/hackathon-book/blog/tags/physical-ai",
+                "page": 1,
+                "postsPerPage": 10,
+                "totalPages": 1,
+                "totalCount": 1,
+                "blogDescription": "Blog",
+                "blogTitle": "Blog"
+              }
+            }
+          ],
+          "unlisted": false
+        },
+        "/hackathon-book/blog/tags/robotics": {
+          "label": "robotics",
+          "items": [
+            "/2025/01/01/welcome"
+          ],
+          "permalink": "/hackathon-book/blog/tags/robotics",
+          "pages": [
+            {
+              "items": [
+                "/2025/01/01/welcome"
+              ],
+              "metadata": {
+                "permalink": "/hackathon-book/blog/tags/robotics",
+                "page": 1,
+                "postsPerPage": 10,
+                "totalPages": 1,
+                "totalCount": 1,
+                "blogDescription": "Blog",
+                "blogTitle": "Blog"
+              }
+            }
+          ],
+          "unlisted": false
+        },
+        "/hackathon-book/blog/tags/textbook": {
+          "label": "textbook",
+          "items": [
+            "/2025/01/01/welcome"
+          ],
+          "permalink": "/hackathon-book/blog/tags/textbook",
+          "pages": [
+            {
+              "items": [
+                "/2025/01/01/welcome"
+              ],
+              "metadata": {
+                "permalink": "/hackathon-book/blog/tags/textbook",
+                "page": 1,
+                "postsPerPage": 10,
+                "totalPages": 1,
+                "totalCount": 1,
+                "blogDescription": "Blog",
+                "blogTitle": "Blog"
+              }
+            }
+          ],
+          "unlisted": false
+        }
+      },
+      "blogTagsListPath": "/hackathon-book/blog/tags"
+    }
+  },
+  "docusaurus-plugin-content-pages": {
+    "default": [
+      {
+        "type": "jsx",
+        "permalink": "/hackathon-book/chatbot",
+        "source": "@site/src/pages/chatbot.js"
+      },
+      {
+        "type": "jsx",
+        "permalink": "/hackathon-book/",
+        "source": "@site/src/pages/index.js"
+      }
+    ]
+  },
+  "docusaurus-plugin-debug": {},
+  "docusaurus-theme-classic": {},
+  "docusaurus-bootstrap-plugin": {},
+  "docusaurus-mdx-fallback-plugin": {}
+}

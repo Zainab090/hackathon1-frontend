@@ -1,0 +1,15 @@
+{
+  "id": "introduction/intro",
+  "title": "Chapter 1: Introduction to Physical AI",
+  "description": "What is Physical AI?",
+  "source": "@site/docs/01-introduction/intro.md",
+  "sourceDirName": "01-introduction",
+  "slug": "/introduction/intro",
+  "permalink": "/hackathon-book/docs/introduction/intro",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/DADAbhai-traders/hackathon-book/edit/main/docs/01-introduction/intro.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

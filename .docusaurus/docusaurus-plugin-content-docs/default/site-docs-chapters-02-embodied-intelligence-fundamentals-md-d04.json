@@ -1,0 +1,24 @@
+{
+  "id": "chapters/embodied-intelligence/fundamentals",
+  "title": "Chapter 2: Embodied Intelligence Fundamentals",
+  "description": "Understanding Embodied Cognition",
+  "source": "@site/docs/chapters/02-embodied-intelligence/fundamentals.md",
+  "sourceDirName": "chapters/02-embodied-intelligence",
+  "slug": "/chapters/embodied-intelligence/fundamentals",
+  "permalink": "/hackathon-book/docs/chapters/embodied-intelligence/fundamentals",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/DADAbhai-traders/hackathon-book/edit/main/docs/chapters/02-embodied-intelligence/fundamentals.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Chapter 1: Introduction to Physical AI",
+    "permalink": "/hackathon-book/docs/chapters/introduction/intro"
+  },
+  "next": {
+    "title": "Chapter 3: Robotic Nervous Systems",
+    "permalink": "/hackathon-book/docs/chapters/robotic-nervous-systems/system"
+  }
+}

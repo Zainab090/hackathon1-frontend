@@ -1,0 +1,15 @@
+{
+  "id": "robotic-nervous-systems/system",
+  "title": "Chapter 3: Robotic Nervous Systems",
+  "description": "The Biological Inspiration",
+  "source": "@site/docs/03-robotic-nervous-systems/system.md",
+  "sourceDirName": "03-robotic-nervous-systems",
+  "slug": "/robotic-nervous-systems/system",
+  "permalink": "/hackathon-book/docs/robotic-nervous-systems/system",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/DADAbhai-traders/hackathon-book/edit/main/docs/03-robotic-nervous-systems/system.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}
